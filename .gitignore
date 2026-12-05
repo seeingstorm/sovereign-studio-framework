@@ -3,3 +3,18 @@
 *.key
 *.pem
 *.png
+
+# file system rules (14_TEMPLATES): markdown masters only
+# sensitive tier never enters this repo
+*.sparsebundle
+*.dmg
+_VAULT*/
+.env
+.env.*
+*.p12
+# transit and cleanup folders
+_TO_DELETE/
+00_INBOX/
+# finder aliases and app clutter
+Icon?
+*.alias

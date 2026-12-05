@@ -52,12 +52,14 @@ The SSF encodes a **cognitive dialectic shortcut** — a visual tensegrity syste
 | Document | Status | License | Description |
 | -------- | ------ | ------- | ----------- |
 | `CHARTER.md` | Production | CC-BY-SA 4.0 | Philosophical core & mission statement |
-| `MSA_TEMPLATE_R3.8.md` | Production | CC-BY-SA 4.0 | Master Services Agreement with Sovereign AI clauses |
-| `SOW_TEMPLATE.md` | Production | CC-BY-SA 4.0 | Statement of Work incorporating MSA terms |
-| `VISUAL_ARCH_GUIDE.md` | Production | CC-BY-SA 4.0 | Constitutional Geometry + Markup Dialect annexes |
-| `SOP_Intake_Checklist.md` | Beta | CC-BY-SA 4.0 | Operational workflow activation protocol |
-| `STYLE_SYSTEM_SKETCH_LIGHT.pdf` | Reference | CC-BY-SA 4.0 | Visual design system (ink on graph paper aesthetic) |
-| `AXONOMATIC_DRAFTER_PROMPTS.md` | Reference | CC-BY-SA 4.0 | AI image-generation prompt instructions |
+| `MSA_Template_R3.8.md` | Production | CC-BY-SA 4.0 | Master Services Agreement with Sovereign AI clauses |
+| `SOW-000_Template_R3.1.md` | Production | CC-BY-SA 4.0 | Statement of Work incorporating MSA terms |
+| `VISUAL_ARCHITECTURE_GUIDE_R1.0.md` | Production | CC-BY-SA 4.0 | Constitutional Geometry + Markup Dialect annexes |
+| `SOP_Intake_Checklist.md` | Beta (not yet published) | CC-BY-SA 4.0 | Operational workflow activation protocol |
+| `STYLE_SYSTEM_SKETCH_LIGHT.pdf` | Reference (not yet published) | CC-BY-SA 4.0 | Visual design system (ink on graph paper aesthetic) |
+| `AXONOMATIC_DRAFTER_PROMPTS.md` | Reference (not yet published) | CC-BY-SA 4.0 | AI image-generation prompt instructions |
+
+`_README.md` is the machine-readable index of this repository: each file's revision, phase, status and themes. AI tools should read it first.
 
 ---
 
